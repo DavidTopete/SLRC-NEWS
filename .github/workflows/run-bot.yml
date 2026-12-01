@@ -2,10 +2,10 @@ name: Run SLRC News Bot
 
 on:
   schedule:
-    # 04:17 AM San Luis Río Colorado (UTC-7) = 11:17 UTC
-    # Se usa :17 para reducir retrasos de GitHub Actions
+    # 01:48 AM San Luis Río Colorado (UTC-7) = 08:48 UTC
+    # Se usa :48 para reducir retrasos de GitHub Actions
     # que suelen ocurrir al inicio de cada hora.
-    - cron: '17 11 * * *'
+    - cron: '48 8 * * *'
 
   # Permite ejecutar manualmente desde GitHub Actions
   workflow_dispatch:
